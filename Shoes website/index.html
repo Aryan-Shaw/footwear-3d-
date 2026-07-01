@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Art of Footwear</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">AURA</a>
+        <ul class="nav-links">
+            <li><a href="https://www.youtube.com/watch?v=xvFZjo5PgG0" target="_blank">Lookbook Video</a></li>
+            <li><a href="#page-2">Details</a></li>
+            <li><a href="#page-4">Order</a></li>
+        </ul>
+    </nav>
+
+    <section id="page-1">
+        <div class="p1-container">
+            <div class="p1-text-left">
+                <h2>The Horizon</h2>
+                <p>Sculpted aerodynamics meet unparalleled comfort.</p>
+            </div>
+            
+            <div class="shoe-placeholder">
+                <model-viewer class="contain" src="assets/shoes.glb" auto-rotate></model-viewer>
+            </div>
+            
+            <div class="p1-text-right">
+                <h2>Pure Origin</h2>
+                <p>Sourced from sustainable, premium Italian leathers.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-2">
+        <div class="side-container">
+            <div class="shoe-placeholder">
+            </div>
+            
+            <div class="text-block">
+                <span class="tag">Engineering</span>
+                <h2 ></h2>
+                <p >Every line serves a purpose. Designed with an adaptive silhouette that contours organically to your stride, delivering absolute stability without sacrificing a millimeter of style.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-3">
+        <div class="side-container">
+            <div class="text-block pg3">
+                <span class="tag">The Interior</span>
+                <h2></h2>
+                <p>Step into an engineered oasis. Featuring a climate-controlled, cushioned interior matrix that breathes with you, ensuring freshness from dawn's first light until the city falls asleep.</p>
+            </div>
+            
+            <div class="shoe-placeholder">
+            </div>
+        </div>
+    </section>
+
+    <section id="page-4">
+        
+        <div class="space"></div>
+        <div class="shoe-placeholder">
+        </div>
+        <div class="giant-box-container">
+            
+            <div class="form-middle-content pg4">
+                <h3></h3>
+                <form onsubmit="alert('Order Placed successfully! You will receive it after 2126'); ">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Shipping Address</label>
+                        <textarea id="address" rows="3" required placeholder="123 Luxury Lane, Suite 400..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Complete Order</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.3.1/model-viewer.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/TextPlugin.min.js"></script>
+<script src="sys.js"></script>
+</body>
+</html>

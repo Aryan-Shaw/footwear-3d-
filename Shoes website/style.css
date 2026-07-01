@@ -1,0 +1,294 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FFFFFF;
+            color: #111111;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            padding-top: 80px; /* Offset to prevent navbar from covering hero content */
+        }
+
+        h1, h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #555555;
+            font-weight: 300;
+        }
+
+        /* --- dummy nav --- */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 80px;
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #F0F0F0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 8%;
+            z-index: 100;
+        }
+
+        .navbar .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            text-decoration: none;
+            color: #111111;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #555555;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: #111111;
+        }
+
+        /* --- pages --- */
+        section {
+            width: 100vw;
+            height: calc(100vh - 80px); /* Adjust height according to navbar offset */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            padding: 0 8%;
+            border-bottom: 1px solid #F0F0F0;
+        }
+
+        /* --- 3d shoes --- */
+        .shoe-placeholder {
+            background: #f9f9f910;
+            border: 1px dashed #e0e0e000;
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        model-viewer{
+            width: 100%;
+            height: 100%;
+        }
+
+        /* --- page1 --- */
+        .p1-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr 1fr;
+            align-items: center;
+            gap: 40px;
+            width: 100%;
+        }
+
+        /* Paragraph alidgns */
+        .p1-text-left { 
+            text-align: center; 
+        }
+        .p1-text-right { 
+            text-align: center; 
+        }
+        
+        .p1-container .shoe-placeholder {
+            height: 500px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.02);
+        }
+
+        /* --- pg2 and pg3 --- */
+        .side-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 100px;
+            width: 100%;
+            align-items: center;
+        }
+
+        .side-container .shoe-placeholder {
+            height: 550px;
+            width: 100%;
+        }
+
+        .text-block h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .text-block .tag {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: #888888;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* --- pg4 --- */
+        #page-4 {
+            padding: 0;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* shoes*/
+        #page-4 .shoe-placeholder {
+            position: absolute;
+            top: 10%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 400px;
+            height: auto;
+            z-index: 1; 
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.164);
+        }
+
+        .giant-box-container {
+            position: relative;
+            min-width: 75vw;
+            height: 100%;
+            z-index: 2;
+            
+            background-color: #FFFFFF; 
+            border-left: 2px solid #111111;
+            border-right: 2px solid #111111;
+            border-top: 2px solid #111111;
+            background-image: url('assets/shoesbox.jpeg');
+            background-size: cover;
+            opacity: 0.95;
+            backdrop-filter: blur(10px);                  
+             -webkit-backdrop-filter: blur(10px); 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+        }
+
+
+        .form-middle-content {
+            width: 100%;
+            max-width: 400px;
+            padding: 20px;
+            text-align: center;
+            background: rgba(49, 16, 1, 0.233);
+            backdrop-filter: blur(10px);                  
+             -webkit-backdrop-filter: blur(10px); 
+        }
+
+        .form-middle-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+        }
+
+        /* --- forms and all  --- */
+        .form-group {
+            margin-bottom: 24px;
+            text-align: left;
+        }
+
+        .form-group label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 500;
+            display: block;
+            margin-bottom: 8px;
+            color: #333333;
+        }
+
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid #E0E0E0;
+            background: #FCFCFC;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.95rem;
+            color: #111111;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            border-color: #111111;
+            background: #FFFFFF;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: #111111;
+            color: #FFFFFF;
+            border: none;
+            padding: 18px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.15em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            background: #333333;
+        }
+
+        /* --- RESPONSIVE FIX --- */
+        @media (max-width: 900px) {
+            .navbar {
+                padding: 0 5%;
+            }
+            .nav-links {
+                gap: 20px;
+            }
+            .p1-container, .side-container {
+                grid-template-columns: 1fr;
+                gap: 40px;
+                text-align: center !important;
+            }
+            section {
+                height: auto;
+                padding: 80px 5%;
+            }
+            .p1-text-left { order: 2; }
+            .p1-container .shoe-placeholder { order: 1; height: 350px;}
+            .p1-text-right { order: 3; }
+            .side-container .shoe-placeholder { height: 350px; }
+
+            .giant-box-container {
+                width: 90vw;
+                margin: 0 5vw;
+            }
+        }
+        .space{
+            height: 80vh;
+            width: 100vw;
+        }
